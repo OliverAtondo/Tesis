@@ -1,0 +1,498 @@
+{
+  "summary": {
+    "chamfer_distance": {
+      "mean": 0.06455715511853077,
+      "std": 0.014140268441461724,
+      "min": 0.03814045751824566,
+      "max": 0.10497947626300838
+    },
+    "chamfer_fwd": {
+      "mean": 0.02962461373931318,
+      "std": 0.006361685703397085,
+      "min": 0.018597638245842426,
+      "max": 0.04444550456743636
+    },
+    "chamfer_bwd": {
+      "mean": 0.034932541379217585,
+      "std": 0.008055576819996017,
+      "min": 0.019387572522275742,
+      "max": 0.06053397169557202
+    },
+    "volume_error": {
+      "mean": 0.7920962720329399,
+      "std": 0.07800775727476014,
+      "min": 0.6232638888888888,
+      "max": 0.9356287425149701
+    },
+    "axis_align_error_deg": {
+      "mean": 1.708038973344955,
+      "std": 0.817870262066954,
+      "min": 0.3238513094526778,
+      "max": 3.749252854728486
+    },
+    "chamfer_baseline": {
+      "mean": 0.08798084462570417,
+      "std": 0.034153970315340086,
+      "min": 0.026020448571013717,
+      "max": 0.21757455364471998
+    },
+    "chamfer_improvement": {
+      "mean": 0.18776987265862577,
+      "std": 0.2796878518297285,
+      "min": -0.7955971760827909,
+      "max": 0.6688134339246575
+    }
+  },
+  "per_sample": [
+    {
+      "chamfer_distance": 0.0621174855886866,
+      "chamfer_fwd": 0.026676789906578704,
+      "chamfer_bwd": 0.03544069568210789,
+      "volume_error": 0.7628705148205928,
+      "axis_align_error_deg": 1.3304566649892355,
+      "chamfer_baseline": 0.10437862763240918,
+      "chamfer_improvement": 0.4048830972615763
+    },
+    {
+      "chamfer_distance": 0.05784233451229391,
+      "chamfer_fwd": 0.025175733881787513,
+      "chamfer_bwd": 0.0326666006305064,
+      "volume_error": 0.6897689768976898,
+      "axis_align_error_deg": 1.2165966135740294,
+      "chamfer_baseline": 0.08214676576932887,
+      "chamfer_improvement": 0.295865954422146
+    },
+    {
+      "chamfer_distance": 0.05700228773677211,
+      "chamfer_fwd": 0.025534477851544148,
+      "chamfer_bwd": 0.03146780988522796,
+      "volume_error": 0.731066460587326,
+      "axis_align_error_deg": 1.2575661096437538,
+      "chamfer_baseline": 0.0810248101086353,
+      "chamfer_improvement": 0.29648353806265776
+    },
+    {
+      "chamfer_distance": 0.07064386333733987,
+      "chamfer_fwd": 0.029748634403433866,
+      "chamfer_bwd": 0.040895228933906,
+      "volume_error": 0.7984732824427481,
+      "axis_align_error_deg": 1.8527685070867055,
+      "chamfer_baseline": 0.1207564619557441,
+      "chamfer_improvement": 0.41498896048122
+    },
+    {
+      "chamfer_distance": 0.04384332665327767,
+      "chamfer_fwd": 0.02106567760759155,
+      "chamfer_bwd": 0.02277764904568612,
+      "volume_error": 0.6597110754414125,
+      "axis_align_error_deg": 1.4975018051602205,
+      "chamfer_baseline": 0.07602629740637443,
+      "chamfer_improvement": 0.4233136671259013
+    },
+    {
+      "chamfer_distance": 0.059612287719260915,
+      "chamfer_fwd": 0.02776541583770009,
+      "chamfer_bwd": 0.03184687188156082,
+      "volume_error": 0.7811094452773613,
+      "axis_align_error_deg": 0.7900625328081842,
+      "chamfer_baseline": 0.07023355041237155,
+      "chamfer_improvement": 0.15122776266824908
+    },
+    {
+      "chamfer_distance": 0.050802237390231306,
+      "chamfer_fwd": 0.022337464258869427,
+      "chamfer_bwd": 0.028464773131361882,
+      "volume_error": 0.6483333333333333,
+      "axis_align_error_deg": 2.801908477578952,
+      "chamfer_baseline": 0.0969027220395733,
+      "chamfer_improvement": 0.4757398314416328
+    },
+    {
+      "chamfer_distance": 0.056699535273723636,
+      "chamfer_fwd": 0.02636252466753816,
+      "chamfer_bwd": 0.030337010606185478,
+      "volume_error": 0.7045813586097947,
+      "axis_align_error_deg": 1.8489619828001904,
+      "chamfer_baseline": 0.09467378311362444,
+      "chamfer_improvement": 0.4011062681875227
+    },
+    {
+      "chamfer_distance": 0.038238980104836603,
+      "chamfer_fwd": 0.018851407582560858,
+      "chamfer_bwd": 0.019387572522275742,
+      "volume_error": 0.6842923794712286,
+      "axis_align_error_deg": 1.5905315968660416,
+      "chamfer_baseline": 0.06924359171344321,
+      "chamfer_improvement": 0.4477614583731545
+    },
+    {
+      "chamfer_distance": 0.0414529252472705,
+      "chamfer_fwd": 0.020217687575807875,
+      "chamfer_bwd": 0.02123523767146262,
+      "volume_error": 0.646774193548387,
+      "axis_align_error_deg": 1.4115303271353636,
+      "chamfer_baseline": 0.026020448571013717,
+      "chamfer_improvement": -0.5930903394743265
+    },
+    {
+      "chamfer_distance": 0.0562055729333491,
+      "chamfer_fwd": 0.024983220664257913,
+      "chamfer_bwd": 0.031222352269091192,
+      "volume_error": 0.7429519071310116,
+      "axis_align_error_deg": 1.208041679227285,
+      "chamfer_baseline": 0.09315655732965392,
+      "chamfer_improvement": 0.39665467955783346
+    },
+    {
+      "chamfer_distance": 0.05760566886117257,
+      "chamfer_fwd": 0.02685202504187588,
+      "chamfer_bwd": 0.03075364381929669,
+      "volume_error": 0.7552674230145867,
+      "axis_align_error_deg": 1.7183972993314338,
+      "chamfer_baseline": 0.10318496264511787,
+      "chamfer_improvement": 0.44172418747395703
+    },
+    {
+      "chamfer_distance": 0.03814045751824566,
+      "chamfer_fwd": 0.018597638245842426,
+      "chamfer_bwd": 0.019542819272403235,
+      "volume_error": 0.6232638888888888,
+      "axis_align_error_deg": 0.6379646213934413,
+      "chamfer_baseline": 0.051742657760497676,
+      "chamfer_improvement": 0.2628817465313206
+    },
+    {
+      "chamfer_distance": 0.05360451715215396,
+      "chamfer_fwd": 0.023512876944658527,
+      "chamfer_bwd": 0.030091640207495433,
+      "volume_error": 0.6907216494845361,
+      "axis_align_error_deg": 2.903466075748106,
+      "chamfer_baseline": 0.0623078295673684,
+      "chamfer_improvement": 0.13968248413795656
+    },
+    {
+      "chamfer_distance": 0.04464698940713231,
+      "chamfer_fwd": 0.021003674968753414,
+      "chamfer_bwd": 0.0236433144383789,
+      "volume_error": 0.6712328767123288,
+      "axis_align_error_deg": 1.5416735597408937,
+      "chamfer_baseline": 0.048091402118305315,
+      "chamfer_improvement": 0.07162221435548323
+    },
+    {
+      "chamfer_distance": 0.06423966577599222,
+      "chamfer_fwd": 0.02559605568920903,
+      "chamfer_bwd": 0.03864361008678318,
+      "volume_error": 0.7427597955706985,
+      "axis_align_error_deg": 0.3810354981072366,
+      "chamfer_baseline": 0.17804279753824084,
+      "chamfer_improvement": 0.6391897528896414
+    },
+    {
+      "chamfer_distance": 0.05300338314915827,
+      "chamfer_fwd": 0.022357917699398783,
+      "chamfer_bwd": 0.03064546544975949,
+      "volume_error": 0.6980802792321117,
+      "axis_align_error_deg": 1.454276580844579,
+      "chamfer_baseline": 0.09000587119805825,
+      "chamfer_improvement": 0.4111119369921532
+    },
+    {
+      "chamfer_distance": 0.07205776928697019,
+      "chamfer_fwd": 0.03087333578558402,
+      "chamfer_bwd": 0.041184433501386175,
+      "volume_error": 0.8189509306260575,
+      "axis_align_error_deg": 1.2309876886375506,
+      "chamfer_baseline": 0.21757455364471998,
+      "chamfer_improvement": 0.6688134339246575
+    },
+    {
+      "chamfer_distance": 0.04689268282920043,
+      "chamfer_fwd": 0.02095206768180554,
+      "chamfer_bwd": 0.025940615147394888,
+      "volume_error": 0.6941580756013745,
+      "axis_align_error_deg": 1.5749525456757294,
+      "chamfer_baseline": 0.055197666778339774,
+      "chamfer_improvement": 0.15045896745038362
+    },
+    {
+      "chamfer_distance": 0.05483471602683058,
+      "chamfer_fwd": 0.023301890747925783,
+      "chamfer_bwd": 0.031532825278904796,
+      "volume_error": 0.7353951890034365,
+      "axis_align_error_deg": 2.46402464848266,
+      "chamfer_baseline": 0.07124019377318352,
+      "chamfer_improvement": 0.23028401352451616
+    },
+    {
+      "chamfer_distance": 0.06908840114627289,
+      "chamfer_fwd": 0.032258783093495655,
+      "chamfer_bwd": 0.036829618052777235,
+      "volume_error": 0.8437047756874095,
+      "axis_align_error_deg": 3.674717004775829,
+      "chamfer_baseline": 0.08347986621975706,
+      "chamfer_improvement": 0.1723944434170423
+    },
+    {
+      "chamfer_distance": 0.0731644940129443,
+      "chamfer_fwd": 0.034357257094575724,
+      "chamfer_bwd": 0.03880723691836857,
+      "volume_error": 0.849624060150376,
+      "axis_align_error_deg": 1.6716378324264145,
+      "chamfer_baseline": 0.09234471226937226,
+      "chamfer_improvement": 0.20770239881714828
+    },
+    {
+      "chamfer_distance": 0.0772293666871547,
+      "chamfer_fwd": 0.03541778870095509,
+      "chamfer_bwd": 0.04181157798619961,
+      "volume_error": 0.8917293233082707,
+      "axis_align_error_deg": 2.301207449806824,
+      "chamfer_baseline": 0.12847586590382576,
+      "chamfer_improvement": 0.3988803566814103
+    },
+    {
+      "chamfer_distance": 0.05989051733845698,
+      "chamfer_fwd": 0.028617129113288363,
+      "chamfer_bwd": 0.03127338822516862,
+      "volume_error": 0.8211624441132638,
+      "axis_align_error_deg": 1.8921714961802165,
+      "chamfer_baseline": 0.09137885460296527,
+      "chamfer_improvement": 0.34459106979752496
+    },
+    {
+      "chamfer_distance": 0.07633491019433646,
+      "chamfer_fwd": 0.03565582630293698,
+      "chamfer_bwd": 0.04067908389139947,
+      "volume_error": 0.9169096209912536,
+      "axis_align_error_deg": 0.6661724310003878,
+      "chamfer_baseline": 0.09773370976814168,
+      "chamfer_improvement": 0.21895003908652
+    },
+    {
+      "chamfer_distance": 0.05585777125259085,
+      "chamfer_fwd": 0.026012349985913712,
+      "chamfer_bwd": 0.029845421266677143,
+      "volume_error": 0.7906602254428341,
+      "axis_align_error_deg": 1.0116241069721459,
+      "chamfer_baseline": 0.10162444712362609,
+      "chamfer_improvement": 0.4503510441277983
+    },
+    {
+      "chamfer_distance": 0.08331304397816314,
+      "chamfer_fwd": 0.037690384239283344,
+      "chamfer_bwd": 0.04562265973887979,
+      "volume_error": 0.881619937694704,
+      "axis_align_error_deg": 1.9989990163726896,
+      "chamfer_baseline": 0.12676521585753997,
+      "chamfer_improvement": 0.34277677504378506
+    },
+    {
+      "chamfer_distance": 0.052123652443445675,
+      "chamfer_fwd": 0.025651659110960175,
+      "chamfer_bwd": 0.026471993332485504,
+      "volume_error": 0.7645211930926217,
+      "axis_align_error_deg": 2.156583945134398,
+      "chamfer_baseline": 0.06432958088551873,
+      "chamfer_improvement": 0.18974052487291634
+    },
+    {
+      "chamfer_distance": 0.05381300889382636,
+      "chamfer_fwd": 0.02554141156886159,
+      "chamfer_bwd": 0.028271597324964773,
+      "volume_error": 0.8051750380517504,
+      "axis_align_error_deg": 1.894342267899921,
+      "chamfer_baseline": 0.02996942165570947,
+      "chamfer_improvement": -0.7955971760827909
+    },
+    {
+      "chamfer_distance": 0.060807408227673096,
+      "chamfer_fwd": 0.029557277742097127,
+      "chamfer_bwd": 0.03125013048557597,
+      "volume_error": 0.799396681749623,
+      "axis_align_error_deg": 0.8418618204431062,
+      "chamfer_baseline": 0.07065053094719514,
+      "chamfer_improvement": 0.13932128446251718
+    },
+    {
+      "chamfer_distance": 0.07286267119228948,
+      "chamfer_fwd": 0.03263201585460006,
+      "chamfer_bwd": 0.04023065533768942,
+      "volume_error": 0.8648648648648649,
+      "axis_align_error_deg": 2.7605948086842766,
+      "chamfer_baseline": 0.12140234520581542,
+      "chamfer_improvement": 0.3998248463094829
+    },
+    {
+      "chamfer_distance": 0.06835542952043733,
+      "chamfer_fwd": 0.031493299674139136,
+      "chamfer_bwd": 0.0368621298462982,
+      "volume_error": 0.8560490045941807,
+      "axis_align_error_deg": 2.415650533034529,
+      "chamfer_baseline": 0.08608934546114155,
+      "chamfer_improvement": 0.20599431724926803
+    },
+    {
+      "chamfer_distance": 0.06417791749808555,
+      "chamfer_fwd": 0.029579921851922417,
+      "chamfer_bwd": 0.03459799564616313,
+      "volume_error": 0.825,
+      "axis_align_error_deg": 0.8636608673356919,
+      "chamfer_baseline": 0.07801271294951703,
+      "chamfer_improvement": 0.17734026837887498
+    },
+    {
+      "chamfer_distance": 0.06476512189013961,
+      "chamfer_fwd": 0.03084524716441507,
+      "chamfer_bwd": 0.03391987472572454,
+      "volume_error": 0.868421052631579,
+      "axis_align_error_deg": 3.749252854728486,
+      "chamfer_baseline": 0.06541119853801106,
+      "chamfer_improvement": 0.009877156546764774
+    },
+    {
+      "chamfer_distance": 0.05825275469727238,
+      "chamfer_fwd": 0.028161581769292628,
+      "chamfer_bwd": 0.030091172927979755,
+      "volume_error": 0.8098159509202454,
+      "axis_align_error_deg": 1.866554530651992,
+      "chamfer_baseline": 0.04995382448130592,
+      "chamfer_improvement": -0.16613202897151846
+    },
+    {
+      "chamfer_distance": 0.06624967847920629,
+      "chamfer_fwd": 0.029740512357845743,
+      "chamfer_bwd": 0.036509166121360556,
+      "volume_error": 0.8649045521292218,
+      "axis_align_error_deg": 2.154768118690281,
+      "chamfer_baseline": 0.08401379065102862,
+      "chamfer_improvement": 0.21144281235457904
+    },
+    {
+      "chamfer_distance": 0.05887294259374476,
+      "chamfer_fwd": 0.02815006521179294,
+      "chamfer_bwd": 0.030722877381951823,
+      "volume_error": 0.8066971080669711,
+      "axis_align_error_deg": 1.735170457703501,
+      "chamfer_baseline": 0.07213785715157754,
+      "chamfer_improvement": 0.18388284711535405
+    },
+    {
+      "chamfer_distance": 0.0635199288833878,
+      "chamfer_fwd": 0.02993104662103184,
+      "chamfer_bwd": 0.03358888226235596,
+      "volume_error": 0.8744650499286734,
+      "axis_align_error_deg": 2.423820268072935,
+      "chamfer_baseline": 0.051471481544099376,
+      "chamfer_improvement": -0.2340800571082384
+    },
+    {
+      "chamfer_distance": 0.06432224671786461,
+      "chamfer_fwd": 0.030310459896157296,
+      "chamfer_bwd": 0.034011786821707315,
+      "volume_error": 0.831306990881459,
+      "axis_align_error_deg": 2.1705149511616817,
+      "chamfer_baseline": 0.08324212689889271,
+      "chamfer_improvement": 0.22728732296819495
+    },
+    {
+      "chamfer_distance": 0.0831327143962921,
+      "chamfer_fwd": 0.03833520356126901,
+      "chamfer_bwd": 0.04479751083502309,
+      "volume_error": 0.8951367781155015,
+      "axis_align_error_deg": 1.3132841856957846,
+      "chamfer_baseline": 0.09489597045689901,
+      "chamfer_improvement": 0.1239594895754787
+    },
+    {
+      "chamfer_distance": 0.09165993022235372,
+      "chamfer_fwd": 0.04321530040943049,
+      "chamfer_bwd": 0.048444629812923225,
+      "volume_error": 0.875968992248062,
+      "axis_align_error_deg": 0.3238513094526778,
+      "chamfer_baseline": 0.12303301438682311,
+      "chamfer_improvement": 0.2549972811836549
+    },
+    {
+      "chamfer_distance": 0.08436346720378735,
+      "chamfer_fwd": 0.036485357074930086,
+      "chamfer_bwd": 0.04787811012885725,
+      "volume_error": 0.827922077922078,
+      "axis_align_error_deg": 1.3619999091177577,
+      "chamfer_baseline": 0.10997777971022427,
+      "chamfer_improvement": 0.23290443373131348
+    },
+    {
+      "chamfer_distance": 0.06551203791792304,
+      "chamfer_fwd": 0.03162707199743918,
+      "chamfer_bwd": 0.03388496592048386,
+      "volume_error": 0.7777777777777778,
+      "axis_align_error_deg": 1.614345752320903,
+      "chamfer_baseline": 0.048087414173771284,
+      "chamfer_improvement": -0.36235310306320884
+    },
+    {
+      "chamfer_distance": 0.07307058515112386,
+      "chamfer_fwd": 0.034389824395997255,
+      "chamfer_bwd": 0.038680760755126595,
+      "volume_error": 0.8333333333333334,
+      "axis_align_error_deg": 1.5378607612996202,
+      "chamfer_baseline": 0.07756736090920827,
+      "chamfer_improvement": 0.05797252485291894
+    },
+    {
+      "chamfer_distance": 0.07842776282170173,
+      "chamfer_fwd": 0.038401836576941795,
+      "chamfer_bwd": 0.04002592624475994,
+      "volume_error": 0.8160377358490566,
+      "axis_align_error_deg": 0.5767518267470795,
+      "chamfer_baseline": 0.06551933696562014,
+      "chamfer_improvement": -0.1970170403716847
+    },
+    {
+      "chamfer_distance": 0.0887144291084264,
+      "chamfer_fwd": 0.04293389664640297,
+      "chamfer_bwd": 0.04578053246202343,
+      "volume_error": 0.8421900161030595,
+      "axis_align_error_deg": 0.5226451195254468,
+      "chamfer_baseline": 0.08871061795679146,
+      "chamfer_improvement": -4.296161747856791e-05
+    },
+    {
+      "chamfer_distance": 0.08150267349565306,
+      "chamfer_fwd": 0.036461114670123876,
+      "chamfer_bwd": 0.04504155882552918,
+      "volume_error": 0.879154078549849,
+      "axis_align_error_deg": 3.2722549118186115,
+      "chamfer_baseline": 0.12047458378110835,
+      "chamfer_improvement": 0.32348657336939884
+    },
+    {
+      "chamfer_distance": 0.10497947626300838,
+      "chamfer_fwd": 0.04444550456743636,
+      "chamfer_bwd": 0.06053397169557202,
+      "volume_error": 0.9356287425149701,
+      "axis_align_error_deg": 3.4358138219522423,
+      "chamfer_baseline": 0.14119883732076483,
+      "chamfer_improvement": 0.2565131678490811
+    },
+    {
+      "chamfer_distance": 0.0857642042773562,
+      "chamfer_fwd": 0.03928107561449101,
+      "chamfer_bwd": 0.046483128662865185,
+      "volume_error": 0.8524332810047096,
+      "axis_align_error_deg": 1.3385218112882475,
+      "chamfer_baseline": 0.10738058370767875,
+      "chamfer_improvement": 0.2013062202117343
+    },
+    {
+      "chamfer_distance": 0.06824252291772218,
+      "chamfer_fwd": 0.03228396705490857,
+      "chamfer_bwd": 0.0359585558628136,
+      "volume_error": 0.8234398782343988,
+      "axis_align_error_deg": 1.1426096821224778,
+      "chamfer_baseline": 0.0517582927252748,
+      "chamfer_improvement": -0.31848481324419214
+    }
+  ]
+}

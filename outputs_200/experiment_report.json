@@ -1,0 +1,13 @@
+{
+  "n_points": 512,
+  "n_bones": 60,
+  "fractures_per_bone": 10,
+  "epochs_trained": 200,
+  "best_val_chamfer": 0.003375297616003081,
+  "eval_chamfer_mean": 0.06455715511853077,
+  "eval_chamfer_std": 0.014140268441461724,
+  "eval_chamfer_baseline": 0.08798084462570417,
+  "eval_improvement_mean": 0.18776987265862577,
+  "eval_volume_error_mean": 0.7920962720329399,
+  "eval_axis_error_deg": 1.708038973344955
+}
